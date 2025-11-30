@@ -29,10 +29,10 @@
   <p>I dati possono essere condivisi con servizi di terze parti come Google Firebase e Google AdMob, che li trattano secondo le proprie policy.</p>
 
   <h2>Diritti dell’utente</h2>
-  <p>L’utente può richiedere la cancellazione dei propri dati scrivendo a: <strong>tuoindirizzo@email.com</strong><br>
+  <p>L’utente può richiedere la cancellazione dei propri dati scrivendo a: <strong>pandaveloper@gmail.com</strong><br>
      L’utente può disattivare la personalizzazione degli annunci dalle impostazioni del dispositivo.</p>
 
   <h2>Contatti</h2>
-  <p>Per qualsiasi domanda sulla privacy, contattaci a: <strong>tuoindirizzo@email.com</strong></p>
+  <p>Per qualsiasi domanda sulla privacy, contattaci a: <strong>pandaveloper@gmail.com</strong></p>
 </body>
 </html>
